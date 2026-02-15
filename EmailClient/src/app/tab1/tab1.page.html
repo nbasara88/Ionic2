@@ -1,0 +1,25 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Sending an Email</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+
+  <div class="email-page">
+    <h2>Ready to send an email?</h2>
+    <p>
+      Tap the button below to send an email.
+    </p>
+    <ion-button
+     (click)="sendEmail()"
+      expand="block"
+      size="large"
+      color="primary"
+    >
+     Send Email
+    </ion-button>
+
+  </div>
+
+</ion-content>
